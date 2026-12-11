@@ -1,11 +1,11 @@
 {
-    "totalFaps": 2272,
+    "totalFaps": 2338,
     "avgPerDay": 1.13,
-    "activeDays": 1566,
-    "nDays": 2009,
+    "activeDays": 1613,
+    "nDays": 2070,
     "timeDiff": {
         "years": 5,
-        "months": 6,
+        "months": 8,
         "days": 0
     },
     "mostDay": {
@@ -49,7 +49,7 @@
     },
     "mostTime": {
         "time": "0245",
-        "count": 40
+        "count": 41
     },
     "longestFapStreak": {
         "pairs": [

@@ -2,3 +2,4 @@ pygal
 calplot
 altair
 vl-convert-python
+rich
